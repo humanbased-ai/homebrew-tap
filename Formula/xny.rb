@@ -1,25 +1,25 @@
 class Xny < Formula
   desc "Command-line client for XnY Cloud"
   homepage "https://docs.xny.ai/developer/cli"
-  version "0.4.0"
+  version "0.4.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/humanbased-ai/homebrew-tap/releases/download/xny/v0.4.0/xny_0.4.0_darwin_arm64.tar.gz"
-      sha256 "6b06c926fc27ed0c87b3a457054202715f537a5b39edb5160685329cad69eaf7"
+      url "https://github.com/humanbased-ai/homebrew-tap/releases/download/xny/v0.4.1/xny_0.4.1_darwin_arm64.tar.gz"
+      sha256 "5e48a921654a92b128577d49ce6d44ccc2f63218e2bfd1e9f29f762502e58c3b"
     else
-      url "https://github.com/humanbased-ai/homebrew-tap/releases/download/xny/v0.4.0/xny_0.4.0_darwin_amd64.tar.gz"
-      sha256 "ea1d4975d6ca08864c4444df70e08477d1f080ea9295a13d99fc102ce9433cd6"
+      url "https://github.com/humanbased-ai/homebrew-tap/releases/download/xny/v0.4.1/xny_0.4.1_darwin_amd64.tar.gz"
+      sha256 "3423ae376d3d4639e11f27fc988cb27a5bdb45b0023a815dba809f20c7c0a30d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/humanbased-ai/homebrew-tap/releases/download/xny/v0.4.0/xny_0.4.0_linux_arm64.tar.gz"
-      sha256 "afdf3aa78b4d45340dda85663fb07b1c5ffbde625ef7f4ddd5bb4204e8cb828a"
+      url "https://github.com/humanbased-ai/homebrew-tap/releases/download/xny/v0.4.1/xny_0.4.1_linux_arm64.tar.gz"
+      sha256 "3e7c053532919d621cafc60ae46fada6689096a0de60ddc3335005d08cc0e03f"
     else
-      url "https://github.com/humanbased-ai/homebrew-tap/releases/download/xny/v0.4.0/xny_0.4.0_linux_amd64.tar.gz"
-      sha256 "a657560ed4d98ffa3d5cf584e6d97e701eea887573873fa1743941a0f497c4d2"
+      url "https://github.com/humanbased-ai/homebrew-tap/releases/download/xny/v0.4.1/xny_0.4.1_linux_amd64.tar.gz"
+      sha256 "b64a23bf5e706a0eaebcab41cc2142f2849850624f492884765a027de60bfc09"
     end
   end
 
